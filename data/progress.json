@@ -1,0 +1,298 @@
+{
+  "appid": "730",
+  "idx": 48,
+  "seeds": [
+    {
+      "q": "a",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "b",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "c",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "d",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "e",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "f",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "g",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "h",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "i",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "j",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "k",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "l",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "m",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "n",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "o",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "p",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "q",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "r",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "s",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "t",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "u",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "v",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "w",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "x",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "y",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "z",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "0",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "1",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "2",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "3",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "4",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "5",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "6",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "7",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "8",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "9",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "case",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "capsule",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "sticker",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "agent",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "music",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "graffiti",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "patch",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "souvenir",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "package",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "knife",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "glove",
+      "pages": 10,
+      "page": 10
+    },
+    {
+      "q": "gloves",
+      "pages": 10,
+      "page": 10
+    }
+  ],
+  "totalAdded": 0,
+  "finished": true,
+  "notes": [
+    "a[0]: HTTP 429",
+    "b[0]: HTTP 429",
+    "c[0]: HTTP 429",
+    "d[0]: HTTP 429",
+    "e[0]: HTTP 429",
+    "f[0]: HTTP 429",
+    "g[0]: HTTP 429",
+    "h[0]: HTTP 429",
+    "i[0]: HTTP 429",
+    "j[0]: HTTP 429",
+    "k[0]: HTTP 429",
+    "l[0]: HTTP 429",
+    "m[0]: HTTP 429",
+    "n[0]: HTTP 429",
+    "o[0]: HTTP 429",
+    "p[0]: HTTP 429",
+    "q[0]: HTTP 429",
+    "r[0]: HTTP 429",
+    "s[0]: HTTP 429",
+    "t[0]: HTTP 429",
+    "u[0]: HTTP 429",
+    "v[0]: HTTP 429",
+    "w[0]: HTTP 429",
+    "x[0]: HTTP 429",
+    "y[0]: HTTP 429",
+    "z[0]: HTTP 429",
+    "0[0]: HTTP 429",
+    "1[0]: HTTP 429",
+    "2[0]: HTTP 429",
+    "3[0]: HTTP 429",
+    "4[0]: HTTP 429",
+    "5[0]: HTTP 429",
+    "6[0]: HTTP 429",
+    "7[0]: HTTP 429",
+    "8[0]: HTTP 429",
+    "9[0]: HTTP 429",
+    "case[0]: HTTP 429",
+    "capsule[0]: HTTP 429",
+    "sticker[0]: HTTP 429",
+    "agent[0]: HTTP 429",
+    "music[0]: HTTP 429",
+    "graffiti[0]: HTTP 429",
+    "patch[0]: HTTP 429",
+    "souvenir[0]: HTTP 429",
+    "package[0]: HTTP 429",
+    "knife[0]: HTTP 429",
+    "glove[0]: HTTP 429",
+    "gloves[0]: HTTP 429"
+  ]
+}

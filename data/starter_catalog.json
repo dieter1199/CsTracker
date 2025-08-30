@@ -1,0 +1,252 @@
+{
+  "updatedAt": 1756561107722,
+  "items": [
+    {
+      "appid": 730,
+      "name": "Snakebite Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Recoil Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Fracture Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Prisma Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Prisma 2 Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Clutch Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Spectrum Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Spectrum 2 Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Chroma Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Chroma 2 Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Chroma 3 Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Falchion Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Horizon Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Gamma Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Gamma 2 Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "CS20 Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Dreams & Nightmares Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Danger Zone Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Operation Broken Fang Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Operation Riptide Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Revolution Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Kilowatt Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Sticker Capsule 2",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "Community Sticker Capsule 1",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "CS:GO Weapon Case",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "CS:GO Weapon Case 2",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "CS:GO Weapon Case 3",
+      "category": "container"
+    },
+    {
+      "appid": 730,
+      "name": "AK-47 | Redline (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "AK-47",
+      "exterior": "Field-Tested",
+      "rarity": "Classified"
+    },
+    {
+      "appid": 730,
+      "name": "AK-47 | Redline (Minimal Wear)",
+      "category": "weapon",
+      "weapon_base": "AK-47",
+      "exterior": "Minimal Wear",
+      "rarity": "Classified"
+    },
+    {
+      "appid": 730,
+      "name": "AK-47 | Vulcan (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "AK-47",
+      "exterior": "Field-Tested",
+      "rarity": "Covert"
+    },
+    {
+      "appid": 730,
+      "name": "AWP | Asiimov (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "AWP",
+      "exterior": "Field-Tested",
+      "rarity": "Covert"
+    },
+    {
+      "appid": 730,
+      "name": "AWP | Dragon Lore (Factory New)",
+      "category": "weapon",
+      "weapon_base": "AWP",
+      "exterior": "Factory New",
+      "rarity": "Covert"
+    },
+    {
+      "appid": 730,
+      "name": "M4A4 | Desolate Space (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "M4A4",
+      "exterior": "Field-Tested",
+      "rarity": "Classified"
+    },
+    {
+      "appid": 730,
+      "name": "M4A1-S | Hot Rod (Factory New)",
+      "category": "weapon",
+      "weapon_base": "M4A1-S",
+      "exterior": "Factory New",
+      "rarity": "Classified"
+    },
+    {
+      "appid": 730,
+      "name": "USP-S | Cortex (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "USP-S",
+      "exterior": "Field-Tested",
+      "rarity": "Classified"
+    },
+    {
+      "appid": 730,
+      "name": "Glock-18 | Water Elemental (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "Glock-18",
+      "exterior": "Field-Tested",
+      "rarity": "Classified"
+    },
+    {
+      "appid": 730,
+      "name": "Desert Eagle | Printstream (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "Desert Eagle",
+      "exterior": "Field-Tested",
+      "rarity": "Covert"
+    },
+    {
+      "appid": 730,
+      "name": "AK-47 | Slate (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "AK-47",
+      "exterior": "Field-Tested",
+      "rarity": "Mil-Spec"
+    },
+    {
+      "appid": 730,
+      "name": "AK-47 | Elite Build (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "AK-47",
+      "exterior": "Field-Tested",
+      "rarity": "Mil-Spec"
+    },
+    {
+      "appid": 730,
+      "name": "M4A1-S | Printstream (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "M4A1-S",
+      "exterior": "Field-Tested",
+      "rarity": "Covert"
+    },
+    {
+      "appid": 730,
+      "name": "USP-S | Kill Confirmed (Field-Tested)",
+      "category": "weapon",
+      "weapon_base": "USP-S",
+      "exterior": "Field-Tested",
+      "rarity": "Covert"
+    }
+  ]
+}

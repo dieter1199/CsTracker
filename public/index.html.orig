@@ -1,0 +1,160 @@
+
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CS Investment Tracker</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="data:," />
+  <style>
+    .panel{background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.25);}
+    .suggest-box{position:absolute; z-index:20; background:white; border:1px solid #e5e7eb; border-radius:0.75rem; box-shadow:0 10px 20px rgba(0,0,0,.08); max-height:16rem; overflow:auto;}
+    .suggest-item{padding:0.5rem 0.75rem; cursor:pointer;}
+    .suggest-item:hover{background:#f3f4f6;}
+    .hidden{display:none;}
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+  <header class="sticky top-0 z-10 bg-white/80 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <h1 class="text-xl sm:text-2xl font-semibold">CS Investment Tracker</h1>
+      <div class="flex items-center gap-3">
+        <button id="syncByMykel" class="px-3 py-2 rounded-xl bg-emerald-600 text-white hover:bg-emerald-700 text-sm">Sync extern (ByMykel)</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 pb-24">
+    <div id="deepStatus" class="text-xs text-slate-500 mt-3"></div>
+    <section class="mt-6">
+      <div class="bg-white shadow rounded-2xl p-4 sm:p-6">
+        <h2 class="text-lg font-semibold mb-4">Neues Item</h2>
+
+        <form id="itemForm" class="grid grid-cols-1 lg:grid-cols-12 gap-3 items-end relative">
+          <!-- Category -->
+          <div class="lg:col-span-2">
+            <label class="block text-sm font-medium mb-1">Kategorie</label>
+            <select id="category" class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="">—</option>
+              <option value="weapon">Weapon</option>
+              <option value="container">Case / Capsule</option>
+              <option value="sticker">Sticker</option>
+              <option value="agent">Agent</option>
+              <option value="music">Music Kit</option>
+              <option value="graffiti">Graffiti</option>
+              <option value="patch">Patch</option>
+              <option value="key">Key</option>
+              <option value="souvenir">Souvenir Package</option>
+              <option value="gloves">Gloves</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <!-- Weapon base (only for weapon) -->
+          <div class="lg:col-span-2 hidden" id="weaponWrap">
+            <label class="block text-sm font-medium mb-1">Waffe</label>
+            <div class="relative">
+              <input id="weaponBase" type="text" placeholder="z.B. AK-47" class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <div id="weaponSuggest" class="suggest-box hidden"></div>
+            </div>
+          </div>
+
+          <!-- Exterior (only for weapon) -->
+          <div class="lg:col-span-2 hidden" id="exteriorWrap">
+            <label class="block text-sm font-medium mb-1">Exterior</label>
+            <select id="exterior" class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="">—</option>
+              <option>Factory New</option>
+              <option>Minimal Wear</option>
+              <option>Field-Tested</option>
+              <option>Well-Worn</option>
+              <option>Battle-Scarred</option>
+            </select>
+          </div>
+
+          <!-- Skin (text with suggestions when weapon) -->
+          <div class="lg:col-span-3">
+            <label class="block text-sm font-medium mb-1">Skin / Item</label>
+            <div class="relative">
+              <input id="skinInput" type="text" placeholder="z.B. Redline oder Snakebite Case" class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <div id="skinSuggest" class="suggest-box hidden"></div>
+            </div>
+          </div>
+
+          <!-- Hidden actual Market Name (auto-filled by suggestion) -->
+          <div class="lg:col-span-3 hidden"><label class="block text-sm font-medium mb-1">Item Name (Market)</label><input <div class="lg:col-span-3">
+            <label class="block text-sm font-medium mb-1">Item Name (Market)</label>
+            <input id="name" type="hidden" required placeholder="AK-47 | Redline (Field-Tested)"
+                   class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div class="lg:col-span-2">
+            <label class="block text-sm font-medium mb-1">Kaufdatum</label>
+            <input id="date" type="date" required
+                   class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div class="lg:col-span-1">
+            <label class="block text-sm font-medium mb-1">Anzahl</label>
+            <input id="qty" type="number" min="1" step="1" value="1" required
+                   class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div class="lg:col-span-2">
+            <label class="block text-sm font-medium mb-1">€ / Stück (paid)</label>
+            <input id="unitPaid" type="text" placeholder="z.B. 2.49" required
+                   class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div class="lg:col-span-1 hidden"><label class="block text-sm font-medium mb-1">AppID</label><input <div class="lg:col-span-1">
+            <label class="block text-sm font-medium mb-1">AppID</label>
+            <input id="appid" type="hidden" value="730" min="1"
+                   class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+          </div>
+
+          <div class="lg:col-span-1">
+            <label class="block text-sm font-medium mb-1">Währung</label>
+            <select id="currency" class="w-full rounded-xl border border-slate-300 px-3 py-2 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+              <option value="3" selected>EUR (€)</option>
+              <option value="1">USD ($)</option>
+              <option value="2">GBP (£)</option>
+              <option value="5">RUB (₽)</option>
+            </select>
+          </div>
+
+          <div class="lg:col-span-12 flex gap-3">
+            <button type="submit" class="px-4 py-2 rounded-xl bg-indigo-600 text-white hover:bg-indigo-700">Hinzufügen</button>
+            </div>
+        </form>
+
+        
+      </div>
+    </section>
+
+    <section class="mt-6 flex flex-wrap gap-3">
+      <button id="refreshAll" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200">Alle Preise aktualisieren</button>
+      <button id="exportJson" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200">Export JSON</button>
+      </section>
+
+    <section class="mt-4">
+      <div id="cardsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-5"></div>
+    </section>
+
+    <section class="mt-6">
+      <div class="bg-white shadow rounded-2xl p-4 sm:p-6 flex flex-wrap items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Gesamt bezahlt</div>
+          <div id="sumPaid" class="text-xl font-semibold">€0.00</div>
+        </div>
+        <div class="space-y-1">
+          <div class="text-xs uppercase tracking-wide text-slate-500">Aktueller Gesamtwert</div>
+          <div id="sumValue" class="text-xl font-semibold">€0.00</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+</html>
